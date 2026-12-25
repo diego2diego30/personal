@@ -46,7 +46,7 @@ h2 { grid-column: 2 / -1; font-size: inherit; letter-spacing: -.02em; }
 .index li { border-top: 1px solid var(--ink); }
 .row { display: grid; grid-template-columns: var(--cols); column-gap: var(--gap); padding: 18px 0 28px; text-decoration: none; }
 .num { color: var(--red); font-weight: 700; }
-.icon { display: block; width: 96px; height: 96px; margin-top: 12px; border-radius: 22.5%; }
+.icon { display: block; width: 96px; height: 96px; margin-top: 12px; }
 .icon.round { border-radius: 50%; }
 .row h3 { font-size: 24px; line-height: 1.15; letter-spacing: -.01em; overflow-wrap: anywhere; }
 .kind { font-weight: 700; text-align: right; }
