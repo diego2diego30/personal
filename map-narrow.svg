@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 22 360 312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700">
+<path d="M0 60H236L308 132H360" fill="none" stroke="#c8261a" stroke-width="12" stroke-linejoin="round"/>
+<path d="M0 150H360" fill="none" stroke="#111111" stroke-width="12" stroke-linejoin="round"/>
+<path d="M0 240H236L308 168H360" fill="none" stroke="#8f8a7f" stroke-width="12" stroke-linejoin="round"/>
+<circle cx="42" cy="60" r="4" fill="#f4f2ec"/>
+<text x="42" y="42" font-size="14" text-anchor="middle" fill="#111111">EconKeys</text>
+<circle cx="126" cy="60" r="4" fill="#f4f2ec"/>
+<text x="126" y="84" font-size="14" text-anchor="middle" fill="#111111">MathematicKeys</text>
+<circle cx="206" cy="60" r="4" fill="#f4f2ec"/>
+<text x="206" y="42" font-size="14" text-anchor="middle" fill="#111111">Cyberkeys</text>
+<circle cx="42" cy="150" r="4" fill="#f4f2ec"/>
+<text x="42" y="132" font-size="14" text-anchor="middle" fill="#111111">ARES</text>
+<circle cx="126" cy="150" r="4" fill="#f4f2ec"/>
+<text x="126" y="174" font-size="14" text-anchor="middle" fill="#111111">Innovation Unit</text>
+<circle cx="214" cy="150" r="4" fill="#f4f2ec"/>
+<text x="214" y="132" font-size="14" text-anchor="middle" fill="#111111">Diego, Inc.</text>
+<circle cx="56" cy="240" r="4" fill="#f4f2ec"/>
+<text x="56" y="222" font-size="14" text-anchor="middle" fill="#111111">Naval Academy</text>
+<circle cx="142" cy="240" r="4" fill="#f4f2ec"/>
+<text x="142" y="265" font-size="14" text-anchor="middle" fill="#111111">Civil-Military Relations</text>
+<circle cx="192" cy="240" r="4" fill="#f4f2ec"/>
+<text x="192" y="222" font-size="14" text-anchor="middle" fill="#111111">China studies</text>
+<rect x="0" y="298" width="98" height="28" fill="#c8261a"/><text x="12" y="317.04" font-size="14" fill="#fff">Interfaces</text>
+<rect x="106" y="298" width="124" height="28" fill="#111111"/><text x="118" y="317.04" font-size="14" fill="#fff">Organizations</text>
+<rect x="238" y="298" width="106" height="28" fill="#8f8a7f"/><text x="250" y="317.04" font-size="14" fill="#fff">Institutions</text>
+<rect x="320.0" y="121.0" width="24" height="58" rx="12.0" fill="#f4f2ec" stroke="#111111" stroke-width="4"/><text x="332" y="104" font-size="17" text-anchor="middle" fill="#111111">Design</text>
+</svg>
