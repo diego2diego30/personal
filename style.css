@@ -46,9 +46,10 @@ h2 { grid-column: 2 / -1; font-size: inherit; letter-spacing: -.02em; }
 .index li { border-top: 1px solid var(--ink); }
 .row { display: grid; grid-template-columns: var(--cols); column-gap: var(--gap); padding: 18px 0 28px; text-decoration: none; }
 .num { color: var(--red); font-weight: 700; }
+.icon { display: block; width: 96px; height: 96px; margin-top: 12px; border-radius: 22.5%; }
+.icon.round { border-radius: 50%; }
 .row h3 { font-size: 24px; line-height: 1.15; letter-spacing: -.01em; overflow-wrap: anywhere; }
 .kind { font-weight: 700; text-align: right; }
-.card-image { grid-column: 3 / -1; display: block; width: 100%; height: auto; margin-top: 18px; }
 a.row:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--ink), 12px 0 var(--ink); }
 a.row:hover .num { color: #fff; }
 
@@ -84,8 +85,9 @@ footer { display: flex; justify-content: space-between; gap: var(--gap); padding
   .lede, .facts, .portrait, .prose, aside, #contact .lede, .links { grid-column: 1 / -1; }
   .portrait { max-width: 320px; }
   .row { grid-template-columns: 40px minmax(0, 1fr); row-gap: 6px; }
-  .row p, .kind, .card-image { grid-column: 2; }
-  .card-image { margin-top: 8px; }
+  .row p, .kind { grid-column: 2; }
+  .num { grid-row: 1 / span 3; }
+  .icon { width: 40px; height: 40px; }
   .kind { text-align: left; font-size: 14px; }
   thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   table, tbody, tr, tbody th, td { display: block; width: auto; }
